@@ -3,3 +3,4 @@ Hello from version2.
 Hello from version3.
 Hello from version4.
 Hello from version5.
+Hello from version6.
