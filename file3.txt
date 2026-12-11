@@ -1,1 +1,2 @@
 Hello from file3 v1.
+Hello from file3 v2.
